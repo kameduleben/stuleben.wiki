@@ -1,6 +1,6 @@
 # Entschlüsselung der Geheimnisse des Bildungssystems in der Schweiz
 
-![](https://images.pexels.com/photos/356065/pexels-photo-356065.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1)
+![](https://images.pexels.com/photos/5940838/pexels-photo-5940838.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1)
 
 Die Schweiz, bekannt für ihre atemberaubende Landschaft und präzisen Zeitmesser, wird auch für ihr außergewöhnliches Bildungssystem gefeiert. Hinter den Postkartenlandschaften verbirgt sich ein komplexes Netzwerk von Bildungsexzellenz, das die Schweiz auf der globalen Bühne auszeichnet.
 Inmitten Europas gelegen, verfügt die Schweiz über ein dezentrales Bildungssystem, das ihre Verpflichtung zur Vielfalt und lokalen Autonomie widerspiegelt. Diese Einzigartigkeit wird durch eine Kombination von linguistischen, kulturellen und historischen Faktoren untermauert. Unter Verwendung von Erkenntnissen aus einem [Swissinfo](https://www.swissinfo.ch/eng/sci-tech/the-swiss-education-system-explained/48148948)-Artikel mit dem Titel "The Swiss Education System Explained" entwirren wir die Schichten des schweizerischen Bildungsteppichs.
